@@ -36,7 +36,7 @@ spec:
       "kubernetes": {
         "kubeconfig": "/etc/cni/net.d/whereabouts.d/whereabouts.kubeconfig"
       },
-      "range": "192.169.1.0/24",
+      "range": "${NETOP_NETWORK_RANGE}",
       "exclude": [],
       "log_file": "/var/log/whereabouts.log",
       "log_level": "info"
