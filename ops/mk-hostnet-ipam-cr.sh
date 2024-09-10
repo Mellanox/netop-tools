@@ -40,4 +40,5 @@ spec:
       "log_level": "info"
     }
 EOF
+# "gateway": "${NETOP_NETWORK_GW}" # for ipam config above may need to set depending on fabric design
 done
