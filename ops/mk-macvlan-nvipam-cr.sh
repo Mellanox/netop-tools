@@ -12,7 +12,6 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 source ${NETOP_ROOT_DIR}/global_ops.cfg
-source ${NETOP_ROOT_DIR}/global_ops.cfg
 if [ "$#" -lt 1 ];then
   echo "usage:$0 ${NETWORK_MASTER} {NETWORK IDX}"
   echo "example:$0 ens1f0np0 a"
