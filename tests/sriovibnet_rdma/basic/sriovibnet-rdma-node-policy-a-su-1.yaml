@@ -5,11 +5,11 @@ metadata:
   namespace: nvidia-network-operator
 spec:
   deviceType: netdevice
-  mtu: 1500
+  mtu: 9000
   nicSelector:
     vendor: "15b3"
-    rootDevices: [ "0000:81:00.0" ]
-  numVfs: 4
+    pfNames: [ "ibs0f1" ]
+  numVfs: 2
   linkType: IB
   priority: 90    # used to resolve multiple policy definitions, lower value, higher priority
   isRdma: true
