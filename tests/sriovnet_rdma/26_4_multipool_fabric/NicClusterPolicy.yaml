@@ -1,0 +1,23 @@
+---
+apiVersion: mellanox.com/v1alpha1
+kind: NicClusterPolicy
+metadata:
+  name: nic-cluster-policy
+spec:
+  secondaryNetwork:
+    cniPlugins:
+      image: plugins
+      repository: nvcr.io/nvstaging/mellanox
+      version: network-operator-v26.4.0-beta.7
+      imagePullSecrets: [ngc-image-secret]
+    multus:
+      image: multus-cni
+      repository: nvcr.io/nvstaging/mellanox
+      version: network-operator-v26.4.0-beta.7
+      imagePullSecrets: [ngc-image-secret]
+  nvIpam:
+    image: nvidia-k8s-ipam
+    repository: nvcr.io/nvstaging/mellanox
+    version: network-operator-v26.4.0-beta.7
+    imagePullSecrets: [ngc-image-secret]
+    enableWebhook: false
